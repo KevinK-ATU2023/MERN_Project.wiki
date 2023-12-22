@@ -34,8 +34,8 @@ On load the page will tell you whether you are signed in or not
 
 To create an account, simply enter a first name and last name that isn't in the database.
 
-To sign in, enter a first name and last name that is in the database.
+To sign in, enter a first name and last name that is in the database. Doing so will get watchlist items that was saved on that account previously
 
 _**If you have selected some movies/tv shows to be in your temporary watchlist and created an account, the watchlist items will transfer into the new account**_
 
-# End Of Guide 
+# Thanks for reading. Hope you enjoy my web application.
