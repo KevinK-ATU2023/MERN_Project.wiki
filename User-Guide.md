@@ -16,3 +16,26 @@ That's all the functionality for this page, very basic and easy to use
 When going into this page, it will automatically load and preview all the movies/tv shows you've watchlisted
 
 ![Screenshot_3](https://github.com/KevinK-ATU2023/MERN_Project/assets/123953921/a0af0c54-033a-4229-bfbd-f4cfde735e95)
+
+That's all for the Watchlist page, onto the account page
+
+## Account Page 
+This page will allow you to create an account or sign into an existing account.
+
+On load the page will tell you whether you are signed in or not
+
+### Example of signed out
+
+![Screenshot_4](https://github.com/KevinK-ATU2023/MERN_Project/assets/123953921/ad7dfc25-0ac9-41cc-a3e8-b11cdabcddb0)
+
+### Example of signed in
+
+![Screenshot_5](https://github.com/KevinK-ATU2023/MERN_Project/assets/123953921/bd128289-1e3a-49e3-9705-597ba210522e)
+
+To create an account, simply enter a first name and last name that isn't in the database.
+
+To sign in, enter a first name and last name that is in the database.
+
+_**If you have selected some movies/tv shows to be in your temporary watchlist and created an account, the watchlist items will transfer into the new account**_
+
+# End Of Guide 
