@@ -1,6 +1,16 @@
 # Welcome to my MERN based web application
 This project is basically a movie/tv show watchlist tracker. I will describe how to transverse/use the web application now.
 
+## Run Application and Server
+To get the application up and running in your local machine, run these commands in sequential order:
+1. "git clone https://github.com/KevinK-ATU2023/MERN_Project.git"
+2. "cd MERN_Project"
+3. "npm install"
+4. "npm start"
+5. Open a new command prompt/terminal in the same directory and run this command: "cd back-end"
+6. You might need to run "npm install" and then after that run "node server.js"
+6. The web application and the server should be running now. Enjoy the web application
+
 ## Home Page 
 At first it may not look like much. Use the **search box in the top right** to search for a certain movie/tv show
 
