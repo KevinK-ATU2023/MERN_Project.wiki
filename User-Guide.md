@@ -1,5 +1,3 @@
-
-![Screenshot_3](https://github.com/KevinK-ATU2023/MERN_Project/assets/123953921/cf7d1eb9-3825-4f4a-8ed1-9b318d2eb760)
 # Welcome to my MERN based web application
 This project is basically a movie/tv show watchlist tracker. I will describe how to transverse/use the web application now.
 
